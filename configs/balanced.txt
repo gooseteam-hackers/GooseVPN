@@ -1,7 +1,7 @@
 //profile-title: base64:8J+qvyBHb29zZVZQTg==
 //profile-update-interval: 24
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
-//last update on: 2026-12-09 20:01:18
+//last update on: 2026-12-10 13:14:12
 // 🪿 GooseVPN - 15 конфигов, 5 wLTE, 5 WiFi, 3 резервов, ночной и стабильный WARP
 
 // =-=-=-=-=-= wLTE =-=-=-=-=-=
@@ -13,15 +13,15 @@ vless://---Bug-vpn---@bugvpn-chtelegram.ddns.net:443?mode=gun&security=reality&e
 
 // =-=-=-=-=-= WiFi =-=-=-=-=-=
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#🌐 [WiFi] Global 1
-vless://1806567a-fdd6-47dd-d0fd-b1459853a240@156.238.18.221:8880?security=none&type=ws&host=inaslnyekosshernist.borogomsho12pa34.kiling-spoooky---dude.spikevpn.cfd.&path=/telegram-@spikevpn,telegram-spikevpn,telegram-spikevpn,telegram-spikevpn,telegram-spikevpn,telegram-spikevpn,telegram-spikevpn,telegram-spikevpn,telegram-spikevpn,telegram-spikevpn,spikev2rayng-V2raynspike-telegram-spike-vpn?ed=2056#🌐 [WiFi] Сейшельские о-ва 2
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=www.bt.com&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&sid=ae8011590fe847fa#🌐 [WiFi] Молдова 3
-vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=slotsecondary.cleanfoodshop.org#🌐 [WiFi] ФРГ 4
-vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#🇳🇱 [WiFi] Нидерланды 5
+vless://e8b1500b-e9e8-5492-8312-f4eadf7d0767@162.19.10.99:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=nasnet-162191099-direct.mbghalibaf.com#🇫🇷 [WiFi] Франция 2
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@89.40.0.183:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt3.h1clayd.click&sid=0b7a02ad3ef5b4e3#🌐 [WiFi] Литва 3
+vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#🌐 [WiFi] Болгария 4
+vless://f016bc0f-5309-4782-ac19-4093f20e08d7@uk1.0a0.uk:443?security=reality&encryption=none&pbk=NGQ8m89DupgsVe5xcm6CZrbaoamSwwRznBxL4-2zAn0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=8ed1838f4bbce68f#🌐 [WiFi] Global 5
 
 // =-=-=-=-=-= Резерв =-=-=-=-=-=
 vless://---DIGIV2RAY--@185.146.173.68:2095?type=ws&host=QUENTIN--_--DiG.radiotehran.org.&path=/DigiconnecT?ed=1024&security=none#🪿 [Резерв] Резерв 1
-vless://b412d71a-c1e7-4e2b-a5cd-cc6645754834@185.23.19.149:443?security=reality&encryption=none&pbk=AyYzRutngfmY6GSMSXAU-8ZCTEoWoXFvs8BqvCugYEo&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=nl4.fernstatic.com&sid=ec8b855ae5#🪿 [Резерв] Резерв 2
-vless://a16a3e32-8d63-4dec-8c67-1361388a64ca@46.246.125.153:443?security=reality&encryption=none&pbk=ftglT-Ghp2FPiPlwyEAldfiAE1IL_AJ9UCkfCj0zk2I&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=res.cdn.office.net&sid=a83b77e064761e3c#🪿 [Резерв] Резерв 3
+vless://254c0d38-c3b3-46cc-879b-b16191c1a7fb@45.15.186.177:23545?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=fi-1.udpstream.shop&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&sid=4c9499e6fc251e0c#🪿 [Резерв] Резерв 2
+vless://d0f0a880-0df1-48c9-bdf1-5669fb9483ce@31.76.249.174:443?security=reality&encryption=none&pbk=SB1uC0OEveYjSiS_Nuw9Ld-uVVXWqi794OGnldthY3I&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=conge.ggisopi.su#🪿 [Резерв] Резерв 3
 
 // =-=-=-=-=-= WARP Стабильный =-=-=-=-=-=
 warp://162.159.192.79:3476?ifp=10-20&ifps=20-60&ifpd=5-10&ifpm=m4#Cloud-#1&&detour=warp://162.159.195.203:8319?ifp=10-20&ifps=20-60&ifpd=5-10#Cloud-#🔥 [WARP] Стабильный
